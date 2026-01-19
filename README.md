@@ -20,16 +20,11 @@ This project focuses on understanding **LLM system design, retrieval pipelines, 
 
 ## 🧠 Architecture Overview
 
-User Query
-↓
-Vector Retrieval (ChromaDB)
-↓
-Relevant Document Chunks
-↓
-Local LLM (Ollama)
-↓
-Final Answer (Grounded in Documents)
-
+- User Query
+- Vector Retrieval (ChromaDB)
+- Relevant Document Chunks
+- Local LLM (Ollama)
+- Final Answer (Grounded in Documents)
 
 ---
 
